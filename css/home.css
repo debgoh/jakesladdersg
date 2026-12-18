@@ -1,0 +1,150 @@
+:root{color-scheme:light;--paper:#fff;--ink:#1e2747;--soft:#4a5272;--red:#e4483b;--sun:#ffd23f;--sky:#2a6bd1;--skyd:#1d55ad;--line:#1e2747;--wob:255px 15px 225px 15px/15px 225px 15px 255px;--wob2:15px 225px 15px 255px/255px 15px 225px 15px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Shantell Sans",Nunito,cursive;line-height:1.08;margin:0 0 .45em;font-weight:800}
+h1{font-size:clamp(38px,5.6vw,64px)}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em}
+a{color:var(--sky)}
+section,header.hero,footer,nav{padding-left:max(5vw,16px,calc((100% - 1240px)/2));padding-right:max(5vw,16px,calc((100% - 1240px)/2))}
+section{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.intro{max-width:44em;color:var(--soft);font-size:18px;margin-left:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--red);color:#fff;text-decoration:none;font:700 18px "Shantell Sans",sans-serif;border:3px solid var(--ink);border-radius:var(--wob);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.light{background:#fff;color:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:20px;min-height:70px;background:rgba(255,255,255,.95);border-bottom:3px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 21px "Shantell Sans",sans-serif;margin-right:auto;line-height:1.1}
+.brand img{width:46px;height:46px}
+.brand small{display:block;font:600 13px Nunito,sans-serif;color:var(--soft)}
+.links{display:flex;gap:22px}
+.links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
+.links a:hover{text-decoration:underline wavy var(--red) 2px;text-underline-offset:6px}
+nav .btn{min-height:44px;padding:0 18px;font-size:16px;box-shadow:3px 3px 0 var(--ink)}
+.short{display:none}
+@media(max-width:900px){.links{display:none}.full{display:none}.short{display:inline}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(48px,6vw,88px);max-width:none}
+
+.kicker{display:inline-block;font:700 16px "Shantell Sans",sans-serif;background:var(--sun);padding:4px 14px;border-radius:var(--wob);border:2px solid var(--ink);transform:rotate(-2deg);margin-bottom:20px}
+.u{position:relative;white-space:nowrap}
+.u svg{position:absolute;left:-2%;bottom:-.18em;width:104%;height:.32em;color:var(--sun);z-index:-1}
+.hero h1{position:relative;z-index:0}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:32em}
+.acts{display:flex;flex-wrap:wrap;gap:16px;margin:28px 0 18px}
+.note{font-size:15px;color:var(--soft);max-width:30em}
+.collage{position:relative;aspect-ratio:1/0.86}
+.collage figure{position:absolute;margin:0;background:#fff;padding:10px 10px 34px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.collage figure:before{content:"";position:absolute;top:-14px;left:50%;width:96px;height:28px;margin-left:-48px;background:rgba(255,210,63,.85);transform:rotate(-4deg);border-left:2px dashed rgba(30,39,71,.25);border-right:2px dashed rgba(30,39,71,.25)}
+.collage figcaption{position:absolute;bottom:4px;left:0;right:0;text-align:center;font:700 17px "Shantell Sans",sans-serif;color:var(--ink)}
+.collage .art{width:62%;top:2%;left:0;transform:rotate(-4deg)}
+.collage .cover{width:66%;right:0;bottom:0;transform:rotate(3deg)}
+.collage .cover:before{background:rgba(42,107,209,.55)}
+.arr{position:absolute;width:20%;height:15%;left:58%;top:26%;color:var(--red);transform:rotate(62deg)}
+.st{position:absolute;width:40px;height:40px;color:var(--red)}
+.s1{left:6%;bottom:12%;color:var(--sky);transform:rotate(-12deg)}
+.s2{right:2%;top:0;width:30px;color:var(--sun)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.collage{max-width:560px;width:100%;margin:8px auto 0}}
+
+/* how */
+.how{background:var(--sun);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.how .intro{color:var(--ink)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:3px solid var(--ink);border-radius:var(--wob2);padding:22px 22px 20px;position:relative}
+.steps li:nth-child(even){transform:rotate(.8deg)}
+.steps li:nth-child(odd){transform:rotate(-.6deg)}
+.steps li:before{content:counter(s);display:flex;align-items:center;justify-content:center;width:46px;height:46px;margin-bottom:12px;font:800 24px "Shantell Sans",sans-serif;color:#fff;background:var(--red);border:3px solid var(--ink);border-radius:var(--wob)}
+.steps h3{margin-bottom:6px}
+.steps p{font-size:16px;color:var(--soft);margin-bottom:10px}
+.steps small{font-weight:800;color:var(--skyd);font-size:14px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* books */
+.books{background:var(--sky);color:#fff}
+.books h2{color:#fff}
+.books .intro{color:#e6eeff}
+.bookpick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.bookpick button{display:flex;flex-direction:column;gap:8px;padding:8px 8px 12px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:10px;font:700 15px "Shantell Sans",sans-serif;text-align:left;cursor:pointer;min-height:44px;box-shadow:4px 4px 0 var(--skyd);transition:transform .15s}
+.bookpick button img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.bookpick button span{padding:0 4px;line-height:1.25}
+.bookpick button[aria-selected="true"]{background:var(--sun);box-shadow:5px 5px 0 var(--ink);transform:rotate(-1.5deg)}
+.flip{margin-top:30px}
+.flip-info{max-width:860px;margin:0 auto}
+.flip-info .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:4px}
+.flip-info h3{font-size:26px;color:#fff;margin:0}
+.flip-info .kind{background:var(--sun);color:var(--ink);font:700 13px Nunito,sans-serif;padding:3px 12px;border-radius:var(--wob);border:2px solid var(--ink)}
+.flip-info p{color:#e6eeff;margin:6px 0 18px}
+.flip-stage{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;max-width:960px;margin:0 auto;perspective:2200px}
+.flip-page{aspect-ratio:4/3;background:#fff;border:4px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:8px 8px 0 var(--skyd);cursor:pointer;transform-origin:left center;position:relative}
+.flip-page:after{content:"";position:absolute;inset:0 auto 0 0;width:26px;background:linear-gradient(90deg,rgba(0,0,0,.16),transparent);pointer-events:none}
+.flip-page>img{width:100%;height:100%;object-fit:cover}
+.flip-page.turn-l{animation:turnL .45s ease}
+.flip-page.turn-r{animation:turnR .45s ease}
+@keyframes turnL{from{transform:rotateY(-28deg);opacity:.4}to{transform:none;opacity:1}}
+@keyframes turnR{from{transform:rotateY(28deg);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.flip-page.turn-l,.flip-page.turn-r{animation:none}.bookpick button{transition:none}}
+.flip-art{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:6%}
+.flip-art span{font:800 clamp(17px,2.4vw,28px) "Shantell Sans",sans-serif;color:var(--ink)}
+.flip-art img{max-height:78%;width:auto}
+.flip-btn{width:52px;height:52px;border:3px solid var(--ink);border-radius:var(--wob);background:var(--sun);color:var(--ink);font:800 30px/1 "Shantell Sans",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-bottom:4px;box-shadow:3px 3px 0 var(--ink)}
+.flip-btn:disabled{opacity:.35;cursor:default}
+.flip-dots{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+.flip-dots button{width:14px;height:14px;border-radius:50%;border:2px solid #fff;padding:0;background:transparent;cursor:pointer;position:relative}
+.flip-dots button:before{content:"";position:absolute;inset:-15px -5px}
+.flip-dots button[aria-current="true"]{background:var(--sun);border-color:var(--ink)}
+.flip-dots span{margin-left:8px;font-size:15px;color:#e6eeff}
+@media(max-width:760px){.bookpick{grid-template-columns:repeat(2,minmax(0,1fr))}.flip-stage{grid-template-columns:1fr}.flip-btn{display:none}}
+
+/* prices */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:860px;margin-left:0;margin-top:30px}
+.price{position:relative;border:3px solid var(--ink);border-radius:var(--wob);padding:28px 28px 18px;background:#fff}
+.price.hard{background:#fff7d6;box-shadow:6px 6px 0 var(--ink)}
+.price .tape{position:absolute;top:-14px;right:30px;width:90px;height:26px;background:rgba(228,72,59,.55);transform:rotate(5deg)}
+.amt{font:800 46px "Shantell Sans",sans-serif;margin:4px 0 10px;line-height:1}
+.amt small{font:600 16px Nunito,sans-serif;color:var(--soft)}
+.price p:last-child{color:var(--soft);font-size:16px}
+.pilot{display:inline-block;margin:28px 0 0;font:700 18px "Shantell Sans",sans-serif;background:var(--sun);padding:6px 16px;border:2px solid var(--ink);border-radius:var(--wob);transform:rotate(-1deg)}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:3px dashed rgba(30,39,71,.25)}
+
+.atext p{max-width:38em}
+.promise{background:#e9f1ff;border:2px solid var(--sky);border-radius:var(--wob2);padding:14px 18px;font-size:16px}
+.jl{border:3px solid var(--ink);border-radius:var(--wob2);padding:24px;background:#fff;box-shadow:6px 6px 0 var(--sun);transform:rotate(1deg)}
+.jl img{width:84px;height:84px;margin-bottom:12px}
+.jl p{font-size:16px;color:var(--soft)}
+.jl b{color:var(--ink)}
+.jl .q{font:700 19px "Shantell Sans",sans-serif;color:var(--ink)}
+.jl a{font-weight:800}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding-top:0}
+details{border:3px solid var(--ink);border-radius:var(--wob2);padding:2px 22px;margin-top:14px;max-width:860px;background:#fff}
+summary{cursor:pointer;font:700 19px "Shantell Sans",sans-serif;padding:14px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;line-height:1;color:var(--red)}
+details[open] summary:after{content:"–"}
+details p{color:var(--soft)}
+
+/* cta + footer */
+.cta{background:var(--red);color:#fff;text-align:center;border-top:3px solid var(--ink)}
+.cta h2{color:#fff}
+.cta p{max-width:32em;margin:0 auto 26px;font-size:18px}
+footer{background:var(--ink);color:#d5daea;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:28px;padding-bottom:28px;font-size:15px}
+footer a{color:#fff}
+footer b{color:#fff}
+.arr{z-index:2}
+@media(max-width:560px){.brand{font-size:17px}.brand img{width:40px;height:40px}.collage{aspect-ratio:1/1.05}.collage .art{width:70%}.collage .cover{width:74%}.collage figcaption{font-size:14px}.collage figure{padding:7px 7px 28px}}
+.about .ps{font-size:.95em;color:var(--soft,#4a5272);margin-top:18px}

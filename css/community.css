@@ -1,0 +1,64 @@
+.chero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.logo-card{justify-self:center;max-width:340px;text-align:center;background:#fff;border:3px solid var(--ink);border-radius:var(--wob2);padding:28px 24px 22px;box-shadow:8px 8px 0 var(--sun);transform:rotate(2deg)}
+.logo-card img{width:min(220px,60%);margin:0 auto 14px}
+.logo-card p{font:700 20px "Shantell Sans",sans-serif;margin:0}
+.about2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:3px dashed rgba(30,39,71,.25)}
+.about2 p{max-width:38em}
+.believe-card{border:3px solid var(--ink);border-radius:var(--wob);padding:24px;background:#e9f1ff;transform:rotate(-1deg)}
+.believe{list-style:none;padding:0;margin:0}
+.believe li{padding-left:30px;position:relative;margin-bottom:12px}
+.believe li:before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:50%;background:var(--red);border:2px solid var(--ink)}
+@media(max-width:860px){.chero,.about2{grid-template-columns:1fr}.logo-card{display:none}}
+
+.tool{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:24px;margin-top:26px;box-shadow:6px 6px 0 var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.chip{min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:var(--wob);background:#fff;font:700 15px Nunito,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
+.chip:hover{background:#fff7d6}
+.chip[aria-pressed="true"]{background:var(--red);color:#fff}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;margin:10px 0 14px}
+.seg button{min-height:42px;padding:0 16px;border:0;background:#fff;font:700 14px Nunito,sans-serif;color:var(--soft);cursor:pointer}
+.seg button+button{border-left:2px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--sun);color:var(--ink)}
+.ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.idea{border:2px solid var(--ink);border-radius:var(--wob2);padding:16px;background:#fffdf3;display:flex;flex-direction:column}
+.idea b{font:700 18px "Shantell Sans",sans-serif}
+.idea p{font-size:15px;color:var(--soft);margin:6px 0 10px;flex:1}
+.idea .where{font-size:13px;font-weight:800;color:var(--skyd)}
+.idea button{align-self:flex-start;min-height:42px;padding:0 14px;border:2px solid var(--ink);border-radius:var(--wob);background:#fff;color:var(--ink);font:700 14px Nunito,sans-serif;cursor:pointer}
+.idea button[aria-pressed="true"]{background:var(--sky);color:#fff}
+.empty{color:var(--soft);font-style:italic}
+.trylist{margin-top:22px;border-top:3px dashed rgba(30,39,71,.3);padding-top:18px}
+.trylist ol{margin:8px 0 14px;padding-left:22px;font-weight:700}
+.smallbtn{min-height:42px;padding:0 16px;border:2px solid var(--ink);border-radius:var(--wob);background:var(--red);color:#fff;font:700 14px "Shantell Sans",sans-serif;cursor:pointer;margin-right:8px}
+.smallbtn.ghost{background:#fff;color:var(--ink)}
+#copied{font-size:14px;color:var(--soft)}
+.aside{margin-top:22px;max-width:44em}
+
+.finder{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.finder label{font-weight:800;font-size:15px}
+.finder select{width:100%;min-height:48px;margin-top:6px;border:2px solid var(--ink);border-radius:10px;padding:0 12px;font:16px Nunito,sans-serif;background:#fff;color:var(--ink)}
+.answer{margin-top:16px;background:#e9f1ff;border:2px solid var(--sky);border-radius:var(--wob2);padding:16px 18px}
+.answer p:last-child{margin:0}
+.answer a,.panel .go a{font-weight:800;margin-right:14px;display:inline-block}
+.learn{margin-top:44px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:46px;padding:0 18px;border:3px solid var(--ink);border-bottom:0;border-radius:12px 12px 0 0;background:#fff7d6;font:700 16px "Shantell Sans",sans-serif;color:var(--ink);cursor:pointer;margin-bottom:-3px;position:relative}
+.tabs button[aria-selected="true"]{background:#fff;z-index:1}
+.panel{background:#fff;border:3px solid var(--ink);border-radius:0 14px 14px 14px;padding:24px;box-shadow:6px 6px 0 var(--sun)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.two h4{margin:0 0 6px;font:700 17px "Shantell Sans",sans-serif;color:var(--red)}
+.two ul{margin:0;padding-left:20px;color:var(--soft);font-size:16px}
+.small{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:640px){.finder,.two{grid-template-columns:1fr}.tool,.panel{padding:18px}}
+
+.events{border-top:3px dashed rgba(30,39,71,.25)}
+.evrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-top:24px}
+.event{border:3px solid var(--ink);border-radius:var(--wob2);padding:22px;background:#fff}
+.event.soon{background:var(--sun);transform:rotate(-1deg)}
+.event p{color:var(--soft);margin:0}
+.event.soon p{color:var(--ink)}
+.event .when{font-weight:800;color:var(--skyd);margin-bottom:8px}
+.tagline{display:inline-block;font:700 14px "Shantell Sans",sans-serif;background:#fff;border:2px solid var(--ink);border-radius:var(--wob);padding:2px 10px;margin-bottom:10px}
+@media(max-width:760px){.evrow{grid-template-columns:1fr}}
+.cta .cross{margin-top:26px}
+.cta .cross a{color:#fff}

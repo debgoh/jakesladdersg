@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community | JakesladderSG</title>
+<meta name="claude:search" content="The community page of a small Singapore parent and teacher group for neurodivergent kids. Visitors tap what they notice in their child to see practical things to try and build a try-list, find where to start for help, read plain-language notes on ADHD, autism, dyslexia, dyspraxia and sensory differences, and see past workshops. Sketchbook look: white paper, crayon scribbles, yellow, blue and red bands.">
+<meta name="description" content="JakesladderSG is a small Singapore community of parents and teachers sharing what helps neurodivergent kids at home and in class, with or without a diagnosis.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/community.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="scrib" viewBox="0 0 300 24"><path d="M4 16 C60 6 120 6 180 12 S270 18 296 8 M14 20 C80 12 160 13 290 15" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<nav>
+  <a class="brand" href="community.html"><img src="img/logo.png" alt="JakesladderSG tree and ladder logo"><span>JakesladderSG<small>Community</small></span></a>
+  <div class="links">
+    <a href="#about">Our story</a>
+    <a href="#strategies">Things to try</a>
+    <a href="#resources">Resources</a>
+    <a href="#events">Events</a>
+    <a href="index.html">Stories in My Lines</a>
+  </div>
+  <a class="btn order" href="#join"><span class="full">Join us</span><span class="short">Join</span></a>
+</nav>
+
+<header class="hero chero" id="top">
+  <div class="htext">
+    <p class="kicker">JakesladderSG community</p>
+    <h1>For kids who don't fit <span class="u">the box<svg><use href="#scrib"/></svg></span> (yet)</h1>
+    <p class="lead">We're a small group of parents and teachers in Singapore. We share what has actually helped our neurodivergent kids at home and in class, whether or not there's a diagnosis.</p>
+    <div class="acts">
+      <a class="btn" href="#strategies">Find something to try</a>
+      <a class="btn ghost" href="#join">Join us</a>
+    </div>
+  </div>
+  <div class="logo-card"><img src="img/logo.png" alt=""><p>"A child shouldn't need a label to receive help."</p></div>
+</header>
+
+<section class="about2" id="about">
+  <div>
+    <h2>Our story</h2>
+    <p>We started JakesladderSG because of our son, Jake. He showed signs of ADHD, dyspraxia and social communication difficulties. It was enough to make school and friendships hard, but not enough to get support at school straight away.</p>
+    <p>So we waited, and watched him struggle with friends and schoolwork. When we looked for help outside school, there wasn't much that was practical and available now, especially for kids who seem to be coping "well enough" on paper.</p>
+    <p>What we learnt is that parents and teachers can do a lot in the meantime, if someone shows them how. That's what this community is for: simple things you can try at home and in class this week, not two years from now.</p>
+  </div>
+  <div class="believe-card">
+    <h3>What we believe</h3>
+    <ul class="believe">
+      <li>You don't have to wait for a diagnosis to start helping.</li>
+      <li>Parents and teachers are the ones who change a child's day.</li>
+      <li>Different isn't broken. Every child has strengths to build on.</li>
+      <li>Good help should be free and easy to find.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="how" id="strategies">
+  <h2>What are you noticing?</h2>
+  <p class="intro">Tap anything that sounds like your child. We'll show a few things other parents and teachers have found useful. Pick one or two and give them a couple of weeks.</p>
+  <div class="tool">
+    <div class="chips" id="traits" role="group" aria-label="What you're noticing"></div>
+    <div class="seg" role="group" aria-label="Where">
+      <button type="button" data-where="all" aria-pressed="true">Anywhere</button>
+      <button type="button" data-where="home" aria-pressed="false">At home</button>
+      <button type="button" data-where="school" aria-pressed="false">In class</button>
+    </div>
+    <div id="ideas" aria-live="polite"></div>
+    <div class="trylist" id="trylist" hidden>
+      <h3>My try-list</h3>
+      <ol id="trylist-items"></ol>
+      <button type="button" class="smallbtn" id="copy">Copy list</button>
+      <button type="button" class="smallbtn ghost" id="clear">Clear</button>
+      <span id="copied"></span>
+    </div>
+  </div>
+  <p class="aside">Every child is different. If something doesn't help after a couple of weeks, drop it and try another. That's normal, not failure.</p>
+</section>
+
+<section id="resources">
+  <h2>Resources</h2>
+  <p class="intro">A plain-language starting point on common differences, and where to go in Singapore. This is for learning, not diagnosis. If you're worried, please talk to a doctor or qualified professional.</p>
+  <div class="tool start">
+    <h3>Not sure where to start?</h3>
+    <div class="finder">
+      <label>My child is in
+        <select id="f-age">
+          <option value="pre">Preschool</option>
+          <option value="pri">Primary school or older</option>
+        </select>
+      </label>
+      <label>I'm most worried about
+        <select id="f-worry">
+          <option value="dev">Their development in general</option>
+          <option value="attn">Attention or behaviour</option>
+          <option value="read">Reading and spelling</option>
+          <option value="move">Movement, handwriting, coordination</option>
+          <option value="me">Honestly, how I'm coping</option>
+        </select>
+      </label>
+    </div>
+    <div class="answer" id="f-answer" aria-live="polite"></div>
+  </div>
+  <h3 class="learn">Learn about</h3>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" role="tabpanel" id="panel"></div>
+  <p class="small">JakesladderSG is independent and not linked to any of these organisations. Please contact them directly for advice.</p>
+</section>
+
+<section class="events" id="events">
+  <h2>Events</h2>
+  <p class="intro">Small workshops where we learn, share and meet other families. Join us to hear about the next one first.</p>
+  <div class="evrow">
+    <div class="event soon">
+      <span class="tagline">Coming up</span>
+      <h3>New dates soon</h3>
+      <p><a href="#join">Join us</a> to hear first.</p>
+    </div>
+    <div class="event">
+      <span class="tagline">Past · Workshop 1</span>
+      <h3>Supporting Young Children with Neurodivergence</h3>
+      <p class="when">15 August 2026 · 9:00 AM to 12:00 PM</p>
+      <p>Our first workshop, for parents, teachers and caregivers: the everyday challenges, and practical things to try straight away with young neurodivergent learners.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="join">
+  <h2>Join us</h2>
+  <p>Get practical ideas and early word about workshops, straight to your inbox.</p>
+  <a class="btn light" href="https://forms.gle/vYs6RVYjAXNXUQgz8">Join the community</a>
+  <p class="cross"><a href="index.html">Or see Stories in My Lines, picture books made from your child's own drawings →</a></p>
+</section>
+
+<footer>
+  <span><b>JakesladderSG</b> · <a href="index.html">Stories in My Lines</a> · <a href="community.html">Community</a></span>
+  <span>© 2026 JakesladderSG</span>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  /* ---------- Things to try ---------- */
+  const ideas = {
+    breakdown:["Break it into small steps","Write each step on its own line or sticky note. Cover the rest so only one step shows at a time.","both"],
+    timer:["Use a timer they can see","A timer running down makes \"ten more minutes\" real. Try 10 minutes of work, then a short break.","both"],
+    firstthen:["First this, then that","\"First spelling, then Lego.\" Say it, or draw it in two boxes. Make the \"then\" something they really want.","both"],
+    checklist:["Picture checklist","A short list with pictures for routines like getting ready in the morning. They tick it off themselves.","both"],
+    warnings:["Give a heads-up before changes","Warn at 5 minutes and again at 2. Use the same words each time so it becomes a signal.","both"],
+    visualsched:["Show the day in pictures","A strip of pictures for what's happening today, in order. Cross each one off when it's done.","both"],
+    socialstory:["Tell it as a story first","A short story about what will happen and what they can do, read a few times before the day. <a href=\"index.html\">Our picture books</a> grew out of this.","both"],
+    prepchange:["Preview new places","Look at photos of the place, arrive early, or walk through the plan together the night before.","home"],
+    headphones:["Ear defenders or headphones","Useful for hawker centres, assemblies and fireworks. Let them decide when to wear them.","both"],
+    quietcorner:["A calm corner","A small, quiet spot with a cushion and a few comfort things. It's a place to reset, not a punishment.","both"],
+    movebreaks:["Movement breaks","Short bursts every 20 to 30 minutes: star jumps, carrying books, a walk to the water cooler.","both"],
+    fidget:["Something for their hands","A small squishy toy or textured keyring can help some kids listen better, not worse.","both"],
+    flexseat:["Let them sit differently","A wobble cushion, standing at the counter, or lying on the floor to read. Comfort first.","both"],
+    onestep:["One instruction at a time","Give one step, wait until it's done, then the next. Ask them to say it back to you.","both"],
+    homes:["A home for everything","Labelled boxes and one fixed spot for the school bag, water bottle and shoes.","home"],
+    clearwords:["Say exactly what you mean","\"Put your shoes on now\" instead of \"Shall we get going?\". Explain sayings when they come up.","both"],
+    emotionchart:["Name the feeling","A chart of faces from calm to very upset. Point to it together, then talk about what helps at each level.","both"],
+    calmplan:["Make a calm-down plan together","When they're calm, agree on two or three things to do when feelings get big. Practise them.","home"],
+    roleplay:["Practise with role play","Act out joining a game or asking to borrow something, with toys or with you. Then swap roles.","home"],
+    interestclub:["Find friends through interests","A club or class built around what they love makes conversation much easier.","both"],
+    buddy:["Ask for a kind buddy","Ask the teacher to pair them with a patient classmate for group work or recess.","school"],
+    useinterest:["Teach through their interest","Dinosaur maths, Minecraft spelling. Their favourite thing is the hook.","both"],
+    interesttime:["Set a time for the favourite topic","\"We can talk trains at dinner.\" Knowing when it's coming makes it easier to pause.","home"],
+    bridge:["Use the interest as a bridge","Move from their thing to the next thing: \"Let's bring the dinosaur to the bath.\"","home"]
+  };
+  const traits = [
+    ["Can't get started on homework",["breakdown","timer","firstthen","checklist"]],
+    ["Melts down when plans change",["warnings","visualsched","socialstory","prepchange"]],
+    ["Forgets steps, loses things",["checklist","onestep","homes","visualsched"]],
+    ["Upset in noisy or busy places",["headphones","quietcorner","prepchange","socialstory"]],
+    ["Can't sit still",["movebreaks","fidget","flexseat","timer"]],
+    ["Takes things very literally",["clearwords","socialstory","emotionchart"]],
+    ["Finds it hard to join in",["roleplay","interestclub","buddy","socialstory"]],
+    ["Only wants to talk about one thing",["useinterest","interesttime","bridge"]],
+    ["Big feelings over small things",["emotionchart","calmplan","quietcorner","warnings"]],
+    ["Hard to stop screens or play",["warnings","timer","firstthen","bridge"]]
+  ];
+
+  let picked = new Set(), where = "all", mine = [];
+  try { mine = JSON.parse(localStorage.getItem("jl-try") || "[]"); } catch(e) {}
+  const save = () => { try { localStorage.setItem("jl-try", JSON.stringify(mine)); } catch(e) {} };
+
+  $('traits').innerHTML = traits.map(([t],i) => `<button type="button" class="chip" data-i="${i}" aria-pressed="false">${t}</button>`).join('');
+
+  function drawIdeas(){
+    const box = $('ideas');
+    if (!picked.size){ box.innerHTML = '<p class="empty">Tap one or more of the above to see ideas.</p>'; return; }
+    const keys = [...new Set([...picked].flatMap(i => traits[i][1]))]
+      .filter(k => where === "all" || ideas[k][2] === "both" || ideas[k][2] === where);
+    if (!keys.length){ box.innerHTML = '<p class="empty">Nothing for that setting yet. Try "Anywhere".</p>'; return; }
+    box.innerHTML = '<div class="ideas">' + keys.map(k => {
+      const [t,d,w] = ideas[k], on = mine.includes(k);
+      const label = w === "both" ? "Home or class" : w === "home" ? "At home" : "In class";
+      return `<div class="idea"><span class="where">${label}</span><b>${t}</b><p>${d}</p><button type="button" data-k="${k}" aria-pressed="${on}">${on ? "✓ On my list" : "+ Add to my try-list"}</button></div>`;
+    }).join('') + '</div>';
+  }
+  function drawList(){
+    $('trylist').hidden = !mine.length;
+    $('trylist-items').innerHTML = mine.map(k => `<li><b>${ideas[k][0]}</b></li>`).join('');
+  }
+  $('traits').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    const i = +b.dataset.i;
+    picked.has(i) ? picked.delete(i) : picked.add(i);
+    b.setAttribute('aria-pressed', picked.has(i));
+    drawIdeas();
+  });
+  document.querySelector('.seg').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    where = b.dataset.where;
+    document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    drawIdeas();
+  });
+  $('ideas').addEventListener('click', e => {
+    const b = e.target.closest('button[data-k]'); if (!b) return;
+    const k = b.dataset.k;
+    mine = mine.includes(k) ? mine.filter(x => x !== k) : [...mine, k];
+    save(); drawIdeas(); drawList();
+  });
+  $('clear').addEventListener('click', () => { mine = []; save(); drawIdeas(); drawList(); });
+  $('copy').addEventListener('click', () => {
+    const txt = "My try-list (JakesladderSG)\n" + mine.map((k,i) => `${i+1}. ${ideas[k][0]}: ${ideas[k][1].replace(/<[^>]+>/g,'')}`).join('\n');
+    const done = () => { $('copied').textContent = " Copied."; setTimeout(() => $('copied').textContent = "", 2500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, () => { $('copied').textContent = " Couldn't copy here, sorry."; });
+  });
+  drawIdeas(); drawList();
+
+  /* ---------- Where to start ---------- */
+  const L = {
+    eg:'<a href="https://www.enablingguide.sg">Enabling Guide ↗</a>',
+    ecda:'<a href="https://www.ecda.gov.sg">ECDA ↗</a>',
+    kkh:'<a href="https://www.kkh.com.sg/dcd">KKH DCD ↗</a>',
+    nuh:'<a href="https://www.nuh.com.sg/cdu">NUH CDU ↗</a>',
+    das:'<a href="https://das.org.sg">DAS ↗</a>',
+    spd:'<a href="https://www.spd.org.sg">SPD ↗</a>',
+    caring:'<a href="https://www.caring.sg">CaringSG ↗</a>'
+  };
+  const doctor = "Your GP or polyclinic doctor can refer you for a developmental assessment.";
+  const answers = {
+    pre:{
+      dev:["Have a chat with their preschool teacher about what they see in class. "+doctor+" The Enabling Guide explains early intervention options and subsidies.",["eg","ecda","kkh","nuh"]],
+      attn:["Note down when it happens and what seems to set it off, then share that with their teacher. "+doctor,["kkh","nuh","eg"]],
+      read:["Early reading varies a lot at this age. Lots of reading aloud and rhyming games help. If you're still worried near Primary 1, DAS can advise.",["das","eg"]],
+      move:["Ask your GP or polyclinic about an occupational therapy assessment. Play that builds hand strength (playdough, pegs, climbing) helps meanwhile.",["kkh","nuh","spd"]],
+      me:["You matter too. Caring for a child with extra needs is tiring, and talking to other caregivers really helps. You're very welcome to join us.",["caring"]]
+    },
+    pri:{
+      dev:["Start with your child's form teacher, and ask about the school's learning support staff. "+doctor,["kkh","nuh","eg"]],
+      attn:["Keep a simple log of tricky moments for a week or two, then talk to the form teacher. "+doctor,["kkh","nuh"]],
+      read:["Ask the school about reading support, and look at DAS for dyslexia screening and help.",["das"]],
+      move:["Ask your GP or polyclinic about an occupational therapy referral, and ask the school about extra time or using a keyboard.",["spd","kkh","nuh"]],
+      me:["You matter too. Caring for a child with extra needs is tiring, and talking to other caregivers really helps. You're very welcome to join us.",["caring"]]
+    }
+  };
+  function drawAnswer(){
+    const [t, ls] = answers[$('f-age').value][$('f-worry').value];
+    $('f-answer').innerHTML = `<p>${t}</p><p>${ls.map(k => L[k]).join('')}</p>`;
+  }
+  $('f-age').addEventListener('change', drawAnswer);
+  $('f-worry').addEventListener('change', drawAnswer);
+  drawAnswer();
+
+  /* ---------- Learn about ---------- */
+  const topics = [
+    {t:"ADHD", d:"Ongoing trouble with attention, sitting still or waiting, more than other kids the same age.",
+     f:["Drifts off or gets distracted easily","Fidgets, finds it hard to stay seated","Loses things, struggles to get organised","Acts or speaks before thinking","Starts tasks but doesn't finish them"],
+     s:["Small steps, one at a time","Timers and picture schedules","Regular movement breaks","A quieter work spot","Notice and praise effort, often"], go:["kkh","nuh","eg"]},
+    {t:"Autism", d:"A different way of communicating, socialising and experiencing the world. It looks very different from child to child.",
+     f:["Plays or talks with others differently","Strong, focused interests","Sensitive to noise, light or textures","Likes routine and sameness","Reads social situations differently"],
+     s:["Clear, direct words","Picture supports and schedules","Calmer sensory spaces","Warn before changes","Use their interests"], go:["kkh","nuh","eg"]},
+    {t:"Dyslexia", d:"Reading, writing and spelling are much harder than you'd expect, even with good teaching and a bright child.",
+     f:["Mixes up sounds in words","Reads slowly or guesses words","Spelling is very inconsistent","Avoids reading aloud","Tires quickly with written work"],
+     s:["Learning to read through sight, sound and touch","Extra time for reading and writing","Audiobooks and text-to-speech","Structured phonics","Praise ideas, not just spelling"], go:["das"]},
+    {t:"Dyspraxia", d:"Also called DCD. Planning and coordinating movement is harder, from handwriting to sports.",
+     f:["Messy or slow handwriting","Trouble with buttons, laces, cutlery","Bumps into things, clumsy","Finds sports and balance hard","Needs longer to learn physical tasks"],
+     s:["Break movements into steps","Pencil grips and easier tools","Extra time for writing","Occupational therapy","Let them type where possible"], go:["spd","kkh","nuh"]},
+    {t:"Sensory", d:"Sounds, textures, lights or movement can feel too much, or not enough, compared with other kids.",
+     f:["Covers ears, upset by noise","Fussy about clothes or food textures","Seeks crashing, spinning, squeezing","Very high or very low reactions","Avoids messy play"],
+     s:["A quiet space to retreat to","Sensory breaks and tools","Headphones for noisy places","Different seating options","Respect what they find hard"], go:["spd","kkh","nuh"]}
+  ];
+  $('tabs').innerHTML = topics.map((x,i) => `<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${x.t}</button>`).join('');
+  function drawTopic(i){
+    const x = topics[i];
+    document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.i == i));
+    $('panel').setAttribute('aria-labelledby', 'tab'+i);
+    $('panel').innerHTML = `<p style="font-size:18px">${esc(x.d)}</p><div class="two"><div><h4>You might notice</h4><ul>${x.f.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div><div><h4>What often helps</h4><ul>${x.s.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div></div><p class="go" style="margin:14px 0 0"><b>In Singapore:</b> ${x.go.map(k => L[k]).join('')}</p>`;
+  }
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) drawTopic(+b.dataset.i); });
+  $('tabs').addEventListener('keydown', e => {
+    if (!['ArrowRight','ArrowLeft'].includes(e.key)) return;
+    const cur = +document.querySelector('#tabs [aria-selected="true"]').dataset.i;
+    const n = (cur + (e.key === 'ArrowRight' ? 1 : topics.length - 1)) % topics.length;
+    drawTopic(n); $('tab'+n).focus();
+  });
+  drawTopic(0);
+}
+</script>
+</body>
+</html>
